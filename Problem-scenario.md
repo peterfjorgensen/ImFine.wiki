@@ -12,12 +12,12 @@ Grandma is an independent person and don't want to bother her children to call h
 ## The "I'm Fine" system
 Next week, Grandma is getting the new safety system, called "I'm Fine", for elderly people who may be at risk of suddenly getting ill and not being able to call for help.
 
-With this system she only has to press the big button a couple of times a day when it starts to blink and make a beeping sound. When she press the button, the light stops blinking, the beeping goes away and a green light shows. This is the way of the safety system to tell her that she has sent a message letting her children know she is OK.
+With this system she only has to press the big button a couple of times a day when it starts to blink and makes a beeping sound. When she press the button, the light stops blinking and the beeping goes away. After a few seconds she hear a new sound from the device. This is the way of the safety system to tell her that she has sent a message letting her children know she is OK.
 
-The system monitors all the button push messages from Grandma and if she does not push the button regularly, the system will detect this and send out SMS and/or email messages to her children and to the neighbor. Then they will know that something may be wrong and they must call Grandma and maybe also visit her to help.
+The system monitors all the button push messages from Grandma and if she does not push the button in time, the system will detect this and send out SMS and/or email messages to her children and to the neighbor. Then they will know that something may be wrong with Grandma and they must call her to hear if she is alright. If she doesn't answer the phone they maybe also need to visit her to help.
 
 As long as Grandma push the button within a set time, to report that she is fine, the system will not notify her children. 
 
-When the children receives an alert message on their phone, they know that they must call Grandma to check up on her - maybe she just forgot to press the button!
+When the children receives an alert message from the "I'm Fine" system, on their phone, they know that they must call Grandma to check up on her - maybe she just forgot to press the button!
 
 With the new system, Grandma knows that if she does not push the "I'm Fine" button regularly, it will only be a short time, before her help is on the way.
