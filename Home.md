@@ -5,4 +5,4 @@ This wiki contains a description of my "ImFine" project, which I have submitted 
 The competition is sponsored by **Arduino**, **Microsoft**, **Adafruit**, **Atmel and **Hackster.io**.
 Thanks for setting up this competition.
 
-![](https://github.com/peterfjorgensen/ImFine/blob/master/Documentation/Alive%20Button.png)
+![](https://github.com/peterfjorgensen/ImFine/blob/master/Documentation/ImFine.png)
