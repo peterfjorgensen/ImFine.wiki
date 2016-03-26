@@ -9,7 +9,7 @@ Thank you for setting up this competition.
 ***
 
 ## Overview
-The "I'm Fine" project is about monitoring the well being of especially elderly people, who may not have dayly contact to the family or other people. 
+The "I'm Fine" project is about monitoring the well being of especially elderly people, who may not have daily contact to the family or other people. 
 
 This project provides a simple solution to help monitor people in a non intrusive way and only call out to other people in case 
 
