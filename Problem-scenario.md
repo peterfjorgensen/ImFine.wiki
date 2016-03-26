@@ -10,7 +10,7 @@ Grandma is an independent person and don't want to bother her children to call h
 
  
 ## The "I'm Fine" system
-Next week, Grandma is getting the new safety system, called "I'm Fine", for elderly people who may be at risk of suddenly getting ill and not being able to alert anyone.
+Next week, Grandma is getting the new safety system, called "I'm Fine", for elderly people who may be at risk of suddenly getting ill and not being able to call for help.
 
 With this system she only has to press the big button a couple of times a day when it starts to blink and make a beeping sound. When she press the button, the light stops blinking, the beeping goes away and a green light shows. This is the way of the safety system to tell her that she has sent a message letting her children know she is OK.
 
