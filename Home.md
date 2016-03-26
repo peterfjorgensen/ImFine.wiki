@@ -11,6 +11,6 @@ Thank you for setting up this competition.
 ## Overview
 The "I'm Fine" project is about monitoring the well being of especially elderly people, who may not have daily contact to the family or other people. 
 
-This project provides a simple solution to help monitor people in a non intrusive way and only call out to other people in case 
+This project provides a simple solution to help monitor people in a non intrusive way. By pressing a simple button a few times a day it can be signalled that "I'm Fine" and no help is needed. If the regular signalling stops, the system detects this and sends out email alerts to the family, who can then take proper response.
 
 ![](https://github.com/peterfjorgensen/ImFine/blob/master/Documentation/ImFine.png)
