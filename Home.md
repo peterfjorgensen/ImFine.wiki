@@ -1,4 +1,4 @@
-# Welcome to the ImFine wiki!
+# Welcome to the **ImFine IoT project**
 
 This wiki contains a description of my "ImFine" project, which I have submitted to the "World’s Largest Arduino Maker Challenge" run on the hackster.io maker site.
 
