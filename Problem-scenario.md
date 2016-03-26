@@ -1,6 +1,6 @@
-Problem scenario
+# Problem scenario
 
-Grandma lives alone
+## Grandma lives alone
 Grandma lives alone in her house and she doesn't talk to her family every day. 
 Her children lives far away from her, so she only gets a visit every week or two. Her children are often busy with their own stuff, so they don't call her on the phone as often as they would like.
 
@@ -9,7 +9,7 @@ Grandma is fine with this, as she is still able to take care of herself, but as 
 Grandma is an independent person and don't want to bother her children to call her on the phone every day, even though she knows that they would be happy to.
 
  
-The "I'm Fine" system
+## The "I'm Fine" system
 Next week, Grandma is getting the new safety system, called "I'm Fine", for elderly people who may be at risk of suddenly getting ill and not being able to alert anyone.
 
 With this system she only has to press the big button a couple of times a day when it starts to blink and make a beeping sound. When she press the button, the light stops blinking, the beeping goes away and a green light shows. This is the way of the safety system to tell her that she has sent a message letting her children know she is OK.
