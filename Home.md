@@ -21,4 +21,6 @@ Go to the [Problem scenario](https://github.com/peterfjorgensen/ImFine/wiki/1.-P
 ![](https://github.com/peterfjorgensen/ImFine/blob/master/Documentation/ImFine.png)
 
 ### Future options
-The implementation on the device side is intentionally kept simple, with very few features, but the system can easily be expanded with other types of sensors, like movement detection using a PIR sensor, a smoke detector to detect fire, a temperature sensor to detect abnormal temperatures in the house and so on. This project actually already implements a DHT22 sensor (temperature and humidity), mainly as a proof of concept (it is not monitored in the main application as of now).
+The implementation on the device side is intentionally kept simple, with very few features, but the system can easily be expanded with other types of sensors, like movement detection using a PIR sensor, a smoke detector to detect fire, a temperature sensor to detect abnormal temperatures in the house and so on. 
+
+This project actually already implements a DHT22 sensor to measure temperature and humidity, mainly as a proof of concept anfd for testing the communication between the MKR1000 device and the Azure IoTHub (data it is not monitored in the main application as of now).
