@@ -17,6 +17,7 @@ This project provides a simple solution to help monitor people in a non intrusiv
 
 Go to the [Problem scenario](https://github.com/peterfjorgensen/ImFine/wiki/1.-Problem-scenario) page to read a detailed description of the concept.
 
+### Future options
 The implementation on the device side is intentionally kept simple, with very few features, but the system can easily be expanded with other types of sensors, like movement detection using a PIR sensor, a smoke detector to detect fire, temperature sensor to detect abnormal temperatures in the house and so on.
 
 ![](https://github.com/peterfjorgensen/ImFine/blob/master/Documentation/ImFine.png)
