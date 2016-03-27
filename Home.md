@@ -23,4 +23,4 @@ Go to the [Problem scenario](https://github.com/peterfjorgensen/ImFine/wiki/1.-P
 ### Future options
 The implementation on the **Arduino MKR1000** device side is intentionally kept simple, with very few features, but the system can easily be expanded with other types of sensors. Sensors like movement detection using a PIR sensor, a smoke detector to detect fire, a temperature sensor to detect abnormal temperatures in the house and so on. 
 
-This project actually already implements a DHT22 sensor to measure temperature and humidity, mainly as a proof of concept and for testing the communication between the **MKR1000 **device and the **Microsoft Azure IoTHub** (data it is not monitored in the main application as of now).
+This project actually already implements a DHT22 sensor to measure temperature and humidity, mainly as a proof of concept and for testing the communication between the **MKR1000 device** and the **Microsoft Azure IoTHub** (data it is not monitored in the main application as of now).
