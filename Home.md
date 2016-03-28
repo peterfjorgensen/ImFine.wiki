@@ -8,15 +8,20 @@ The competition is sponsored by **Arduino**, **Microsoft**, **Adafruit**, **Atme
 
 Thank you for setting up this competition.
 
-A note to the reader about the current state of the project:
+### A note to the reader about the current state of the project:
 The project is not finished but has reached a level as a good stable platform to expand on.
 The following lists the functionality currently in good shape.
 
-1. The device can connect to WiFi and Azure IoTHub
+1. The device can connect to WiFi and Azure IoTHub. It uses SSL to connect to Azure IoTHub using Http REST Api and SAS tokens
 2. The device sends and receives messages to Azure IoTHub and also deletes read messages from the IoTHub
 3. The device use an interrupt service routine to detect button pressed from a digital IO pin
 4. The device controls an LED and a piezo buzzer using digital IO pins
 5. The device reads temperature and humidity from a DHT22 sensor and periodically sends data to the Azure IoTHub
+6. The IoTHub backend application is implemented as a C# console application and runs as a Azure WebJob in the cloud
+7. The IoTHub backend apppplication communicates with the service side of the IoTHub and receives feedback from the IoTHub on the success of sending data to the device
+8. The backend application stores data in a Azure SQL server database. Currently all messages sent and received are store in a single table in the database.
+9. The backend application implements a datamodel on top of the SQL database, using Entity Framework 6. Currently the datamodel is very simple and only has one entity for messages
+10. The backend implements an Email class to send emails using any email provider. I have set up a dedicated Google Gmail account and use this to send emails. For testing I can enable that an email is sent to a receiver when the IoTHub receives a message from a device.
 
 ***
 
