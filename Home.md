@@ -9,7 +9,7 @@ The competition is sponsored by **Arduino**, **Microsoft**, **Adafruit**, **Atme
 Thank you for setting up this competition.
 
 ### A note to the reader about the current state of the project:
-The project is not finished as I ran out of time doing the project before the deadline, but I have a really stable platform for an Arduino device to use the Azure IoTHub for transferring messages back and forth. 
+The project is not finished as I ran out of time doing the project before the competition deadline, but I have a really stable platform for an Arduino device to use the Azure IoTHub for transferring messages back and forth. 
 
 Adding the missing application functionality on top of this platform is something I look forward to do.
 
