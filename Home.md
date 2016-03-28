@@ -13,6 +13,8 @@ The project is not finished as I ran out of time doing the project before the co
 
 Adding the missing application functionality on top of this platform is something I look forward to do.
 
+I'm sure that this documentation is missing a lot of stuff (I know it is), so please be gentle with me. 
+
 Although the project is not finished, it has reached a level to be used as a good stable platform to expand on. What I have now can be reused in many different applications.
 
 The following lists the functionality currently in good shape.
