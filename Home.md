@@ -11,6 +11,7 @@ Thank you for setting up this competition.
 A note to the reader about the current state of the project:
 The project is not finished but has reached a level as a good stable platform to expand on.
 The following lists the functionality currently in good shape.
+
 1. The device can connect to WiFi and Azure IoTHub
 2. The device sends and receives messages to Azure IoTHub and also deletes read messages from the IoTHub
 3. The device use an interrupt service routine to detect button pressed from a digital IO pin
