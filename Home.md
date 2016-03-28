@@ -2,7 +2,7 @@
 
 # - - - Work in progress - - -
 
-[Button](https://github.com/peterfjorgensen/ImFine/blob/master/Documentation/Alive%20Button.png)This wiki contains a description of my **"ImFine"** project, which I have submitted to the ["World’s Largest Arduino Maker Challenge"](https://www.hackster.io/challenges/arduino-microsoft-maker) competition run on the [Hackster.io](http://hackster.io) maker site.
+![Button](https://github.com/peterfjorgensen/ImFine/blob/master/Documentation/Alive%20Button.png)This wiki contains a description of my **"ImFine"** project, which I have submitted to the ["World’s Largest Arduino Maker Challenge"](https://www.hackster.io/challenges/arduino-microsoft-maker) competition run on the [Hackster.io](http://hackster.io) maker site.
 
 The competition is sponsored by **Arduino**, **Microsoft**, **Adafruit**, **Atmel** and **Hackster.io**.
 
