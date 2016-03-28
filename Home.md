@@ -1,6 +1,5 @@
 This wiki contains a description of my **"ImFine"** project, which I have submitted to the ["World’s Largest Arduino Maker Challenge"](https://www.hackster.io/challenges/arduino-microsoft-maker) competition run on the [Hackster.io](http://hackster.io) maker site.
 
-## Welcome to the "ImFine" IoT project
 ![Button](https://github.com/peterfjorgensen/ImFine/blob/master/Documentation/Alive%20Button%20-%20small.png)
 
 The competition is sponsored by **Arduino**, **Microsoft**, **Adafruit**, **Atmel** and **Hackster.io**.
