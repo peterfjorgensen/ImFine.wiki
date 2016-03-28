@@ -25,7 +25,7 @@ The following lists the functionality currently in good shape.
 6. The device reads temperature and humidity from a DHT22 sensor and periodically sends data to the Azure IoTHub
 7. The IoTHub backend application is implemented as a C# console application and runs as a Azure WebJob in the cloud
 8. The IoTHub backend application communicates with the service side of the IoTHub and receives feedback from the IoTHub on the success of sending data to the device
-9. The backend application stores data in a Azure SQL server database. Currently all messages sent and received are store in a single table in the database.
+9. The backend application stores data in a Azure SQL server database. Currently all messages sent and received are stored in a single table in the database.
 10. The backend application implements a datamodel on top of the SQL database, using Entity Framework 6. Currently the datamodel is very simple and only has one entity for messages
 11. The backend implements an Email class to send emails using any email provider. I have set up a dedicated Google Gmail account and use this to send emails. For testing I can enable that an email is sent to a receiver when the IoTHub receives a message from a device.
 
